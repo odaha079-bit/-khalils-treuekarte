@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHALILS – Treuekarte</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#101010;
+  color:#eee;
+  font-family:Arial,sans-serif;
+  text-align:center;
+}
+.card{
+  max-width:430px;
+  margin:50px auto;
+  padding:35px 22px;
+}
+.logo{
+  color:#d5ad55;
+  font-size:42px;
+  font-weight:bold;
+  letter-spacing:7px;
+}
+.line{
+  width:70px;
+  height:3px;
+  background:#d5ad55;
+  margin:22px auto;
+}
+h2{color:#d5ad55}
+p{color:#bbb;line-height:1.7}
+.stamps{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  margin:35px 0;
+}
+.stamp{
+  border:1px solid #b99548;
+  border-radius:50%;
+  height:65px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#d5ad55;
+  font-size:25px;
+}
+button{
+  background:#d5ad55;
+  color:#111;
+  border:0;
+  padding:15px 30px;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+}
+.footer{
+  color:#777;
+  margin-top:45px;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">KHALILS</div>
+  <div class="line"></div>
+  <h2>DEINE TREUEKARTE</h2>
+  <p>Schön, dass du da bist!</p>
+  <p>Sammle 7 Stempel und dein 8. Haarschnitt ist GRATIS!</p>
+
+  <div class="stamps">
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">✂</div>
+    <div class="stamp">🎁</div>
+  </div>
+
+  <button>WILLKOMMEN BEI KHALILS</button>
+  <div class="footer">KHALILS BARBERSHOP · TREUE LOHNT SICH</div>
+</div>
+</body>
+</html>
